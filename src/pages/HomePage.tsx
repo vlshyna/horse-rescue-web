@@ -89,9 +89,9 @@ export default function HomePage({
               {T.hero.headline3}
             </h1>
 
-            <p className="text-cream/70 text-lg leading-relaxed mb-9 max-w-lg">
+            {/* <!p className="text-cream/70 text-lg leading-relaxed mb-9 max-w-lg">
               {T.hero.sub}
-            </p>
+            </p> */}
 
             <div className="flex flex-wrap gap-3">
               <button
