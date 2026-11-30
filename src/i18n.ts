@@ -30,7 +30,7 @@ const en: typeof ua = {
   horses: {
     label: 'Currently in our care',
     heading: 'Our Horses',
-    sub: 'Twelve horses — twelve different stories.',
+    sub: ' ',
     meet: 'Meet them',
   },
 
